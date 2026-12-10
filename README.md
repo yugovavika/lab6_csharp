@@ -162,7 +162,7 @@
 
 ### Тестирование
 
-<img width="367" height="445" alt="2026-12-09_23-09-46" src="https://github.com/user-attachments/assets/fd79b598-40f2-43a2-b78e-3e0f08a04720" />
+<img width="476" height="562" alt="2026-12-10_14-54-17" src="https://github.com/user-attachments/assets/45f487a8-2f31-487a-8590-268c8977a1c0" />
 
 
 ## Задача 2
@@ -181,7 +181,7 @@
 
 ### Тестирование
 
-<img width="367" height="445" alt="2026-12-09_23-09-46" src="https://github.com/user-attachments/assets/fd79b598-40f2-43a2-b78e-3e0f08a04720" />
+<img width="476" height="562" alt="2026-12-10_14-54-17" src="https://github.com/user-attachments/assets/45f487a8-2f31-487a-8590-268c8977a1c0" />
 
 
 ## Задача 3
@@ -202,7 +202,7 @@
 6. После работы метода на экран выводится значение счётчика и текстовое представление обёртки. Класс Cat не изменялся.
 
 ### Тестирование
-<img width="367" height="445" alt="2026-12-09_23-09-46" src="https://github.com/user-attachments/assets/fd79b598-40f2-43a2-b78e-3e0f08a04720" />
+<img width="476" height="562" alt="2026-12-10_14-54-17" src="https://github.com/user-attachments/assets/45f487a8-2f31-487a-8590-268c8977a1c0" />
 
 
 # Задание 5
